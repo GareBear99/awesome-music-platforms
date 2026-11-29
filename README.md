@@ -282,6 +282,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Bedroom Producers Blog](https://bedroomproducersblog.com/) - Free plugins, music production news, and resources.
 - [Production Expert](https://www.production-expert.com/) - Plugin reviews, production tutorials, and industry news.
 - [Audio Plugin Deals](https://audioplugin.deals/) - Plugin and sound-pack deals.
+- [JamLoom](https://hannes-software.com/jamloom/) - Offline chord-chart backing band studio with 648 practice charts and Type-1 MIDI, WAV, and printable PDF export.
 - [GitHub Topics - audio-plugin](https://github.com/topics/audio-plugin) - Open-source plugin projects.
 - [GitHub Topics - juce](https://github.com/topics/juce) - JUCE-based audio projects.
 - [JUCE](https://juce.com/) - C++ framework for cross-platform audio plugin development.

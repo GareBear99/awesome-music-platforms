@@ -165,6 +165,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Jamendo](https://www.jamendo.com/) - Independent music platform with licensing and discovery features.
 - [HearThis.at](https://hearthis.at/) - Music-sharing platform for DJs, producers, and independent creators.
 - [Newgrounds Audio Portal](https://www.newgrounds.com/audio) - Long-running community platform for independent music, game audio, and creator culture.
+- [fromband](https://from.band/) - All-in-one link in bio for artists: one artist page to upload and sell music, merch and fan memberships, and list show dates with ticket links.
 
 ## Music Distribution
 

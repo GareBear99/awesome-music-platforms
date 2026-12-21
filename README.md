@@ -313,6 +313,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Helm](https://tytel.org/helm/) - Open-source software synthesizer.
 - [Sonic Pi](https://sonic-pi.net/) - Live coding music environment.
 - [SuperCollider](https://supercollider.github.io/) - Platform for audio synthesis, algorithmic composition, and sound research.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - MIT-licensed server that lets MCP clients separate a track into vocal and instrumental stems through a metered audio API.
 - [Pure Data](https://puredata.info/) - Visual programming environment for audio and multimedia.
 - [Csound](https://csound.com/) - Sound and music computing system.
 

@@ -1,6 +1,6 @@
 {
   "schema": "awesome-music-platforms.platforms.v1",
-  "updated": "2026-11-08",
+  "updated": "2026-12-21",
   "generated_from": "README.md category sections via scripts/generate_platforms_json.py",
   "platforms": [
     {
@@ -92,6 +92,18 @@
       "url": "https://www.newgrounds.com/audio",
       "category": "Independent Artist Platforms",
       "description": "Long-running community platform for independent music, game audio, and creator culture."
+    },
+    {
+      "name": "fromband",
+      "url": "https://from.band/",
+      "category": "Independent Artist Platforms",
+      "description": "All-in-one link in bio for artists: one artist page to upload and sell music, merch and fan memberships, and list show dates with ticket links (free tier: up to 20 tracks with a 10% sales fee; Pro $9.99/mo with 0% platform fee)."
+    },
+    {
+      "name": "No Stairs Please",
+      "url": "https://nostairsplease.com/",
+      "category": "Independent Artist Platforms",
+      "description": "Independent live-music venue directory and drive-time tour-routing map for self-booking bands across all 50 US states, DC, and British Columbia (free tier with 10 venue reveals; All Access $25/mo or $200/yr)."
     },
     {
       "name": "DistroKid",
@@ -502,6 +514,12 @@
       "description": "Music analytics for artists, labels, and managers."
     },
     {
+      "name": "Public Records Spotify Play Count Scraper",
+      "url": "https://apify.com/publicrecords/spotify-play-count-scraper",
+      "category": "Analytics & Artist Tools",
+      "description": "Pay-per-use Apify Actor (free Apify tier available) that reads public Spotify pages for track play counts and monthly listeners via API or MCP; not affiliated with Spotify."
+    },
+    {
       "name": "Reddit - r/WeAreTheMusicMakers",
       "url": "https://www.reddit.com/r/WeAreTheMusicMakers/",
       "category": "Music Communities",
@@ -578,6 +596,18 @@
       "url": "https://audioplugin.deals/",
       "category": "Audio Plugin & Producer Resources",
       "description": "Plugin and sound-pack deals."
+    },
+    {
+      "name": "Ready Release",
+      "url": "https://www.readyrelease.net",
+      "category": "Audio Plugin & Producer Resources",
+      "description": "Paid release-production service for independent artists: human mastering, cover art, short-form video, and release planning, with packages from $179."
+    },
+    {
+      "name": "JamLoom",
+      "url": "https://hannes-software.com/jamloom/",
+      "category": "Audio Plugin & Producer Resources",
+      "description": "Offline chord-chart backing band studio for Windows, macOS, Linux, and Android, with 648 practice charts and Type-1 MIDI, WAV, and printable PDF export (free Community Edition with 54 tracks; Pro $19 one-time)."
     },
     {
       "name": "GitHub Topics - audio-plugin",
@@ -670,6 +700,12 @@
       "description": "Free browser-based real-time music visualizer with morphing presets."
     },
     {
+      "name": "Audio Visualizer Online",
+      "url": "https://audiovisualizeronline.com/",
+      "category": "Music Visualization Tools",
+      "description": "Free-to-use browser music visualizer (Web Audio API, WebGL2, WebCodecs) with local processing and export; companion MIT starter toolkit on GitHub."
+    },
+    {
       "name": "LMMS",
       "url": "https://lmms.io/",
       "category": "Open Source Music Projects",
@@ -728,6 +764,12 @@
       "url": "https://supercollider.github.io/",
       "category": "Open Source Music Projects",
       "description": "Platform for audio synthesis, algorithmic composition, and sound research."
+    },
+    {
+      "name": "Producer MCP",
+      "url": "https://github.com/AceDataCloud/ProducerMCP",
+      "category": "Open Source Music Projects",
+      "description": "MIT-licensed MCP server for vocal/instrumental stem separation; operation requires metered AceDataCloud API access (paid per use), so the server is open source but the service behind it is not free."
     },
     {
       "name": "Pure Data",

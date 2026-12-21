@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased - Community submissions (2026-12-21)
+
+- Added Producer MCP, fromband, JamLoom, Public Records Spotify Play Count Scraper, No Stairs Please, Audio Visualizer Online, and Ready Release, with paid/metered terms stated plainly where they apply.
+- Synced `data/platforms.json` from the README.
+
+
 ## Unreleased - DARPA-worthy SEO maximization pass
 
 - Added stronger GitHub repository metadata guidance.

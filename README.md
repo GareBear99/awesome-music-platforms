@@ -165,7 +165,8 @@ This list is built to support a real independent release ecosystem, including mu
 - [Jamendo](https://www.jamendo.com/) - Independent music platform with licensing and discovery features.
 - [HearThis.at](https://hearthis.at/) - Music-sharing platform for DJs, producers, and independent creators.
 - [Newgrounds Audio Portal](https://www.newgrounds.com/audio) - Long-running community platform for independent music, game audio, and creator culture.
-- [No Stairs Please](https://nostairsplease.com/) - Independent live-music venue directory and drive-time tour-routing map for self-booking bands across all 50 US states, DC, and British Columbia.
+- [fromband](https://from.band/) - All-in-one link in bio for artists: one artist page to upload and sell music, merch and fan memberships, and list show dates with ticket links (free tier: up to 20 tracks with a 10% sales fee; Pro $9.99/mo with 0% platform fee).
+- [No Stairs Please](https://nostairsplease.com/) - Independent live-music venue directory and drive-time tour-routing map for self-booking bands across all 50 US states, DC, and British Columbia (free tier with 10 venue reveals; All Access $25/mo or $200/yr).
 
 ## Music Distribution
 
@@ -179,7 +180,6 @@ This list is built to support a real independent release ecosystem, including mu
 - [RouteNote](https://routenote.com/) - Distribution service with free and paid models.
 - [Symphonic Distribution](https://symphonic.com/) - Distribution, marketing, royalty, and label-services platform.
 - [ONErpm](https://onerpm.com/) - Distribution, label services, marketing, and creator tools.
-- [Spotify Play Count Scraper](https://apify.com/publicrecords/spotify-play-count-scraper) - Play counts for every track on a Spotify track, album, artist or playlist link, plus monthly listeners (Apify Actor, API + MCP).
 
 ## Sample Pack & Loop Marketplaces
 
@@ -264,6 +264,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Linkfire](https://www.linkfire.com/) - Smart links and music marketing analytics.
 - [Feature.fm](https://feature.fm/) - Smart links, pre-saves, and fan journey analytics.
 - [Songstats](https://songstats.com/) - Music analytics for artists, labels, and managers.
+- [Public Records Spotify Play Count Scraper](https://apify.com/publicrecords/spotify-play-count-scraper) - Pay-per-use Apify Actor (free Apify tier available) that reads public Spotify pages for track play counts and monthly listeners via API or MCP; not affiliated with Spotify.
 
 ## Music Communities
 
@@ -284,7 +285,8 @@ This list is built to support a real independent release ecosystem, including mu
 - [Bedroom Producers Blog](https://bedroomproducersblog.com/) - Free plugins, music production news, and resources.
 - [Production Expert](https://www.production-expert.com/) - Plugin reviews, production tutorials, and industry news.
 - [Audio Plugin Deals](https://audioplugin.deals/) - Plugin and sound-pack deals.
-- [JamLoom](https://hannes-software.com/jamloom/) - Offline chord-chart backing band studio with 648 practice charts and Type-1 MIDI, WAV, and printable PDF export.
+- [Ready Release](https://www.readyrelease.net) - Paid release-production service for independent artists: human mastering, cover art, short-form video, and release planning, with packages from $179.
+- [JamLoom](https://hannes-software.com/jamloom/) - Offline chord-chart backing band studio for Windows, macOS, Linux, and Android, with 648 practice charts and Type-1 MIDI, WAV, and printable PDF export (free Community Edition with 54 tracks; Pro $19 one-time).
 - [GitHub Topics - audio-plugin](https://github.com/topics/audio-plugin) - Open-source plugin projects.
 - [GitHub Topics - juce](https://github.com/topics/juce) - JUCE-based audio projects.
 - [JUCE](https://juce.com/) - C++ framework for cross-platform audio plugin development.
@@ -303,6 +305,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [p5.js Sound](https://p5js.org/reference/#/libraries/p5.sound) - Creative coding library for audio-reactive browser visuals.
 - [Three.js](https://threejs.org/) - WebGL library frequently used for browser-based music visualizers.
 - [Vizz.fm](https://vizz.fm/) - Free browser-based real-time music visualizer with morphing presets.
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free-to-use browser music visualizer (Web Audio API, WebGL2, WebCodecs) with local processing and export; companion MIT starter toolkit on GitHub.
 
 ## Open Source Music Projects
 
@@ -316,7 +319,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Helm](https://tytel.org/helm/) - Open-source software synthesizer.
 - [Sonic Pi](https://sonic-pi.net/) - Live coding music environment.
 - [SuperCollider](https://supercollider.github.io/) - Platform for audio synthesis, algorithmic composition, and sound research.
-- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - MIT-licensed server that lets MCP clients separate a track into vocal and instrumental stems through a metered audio API.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - MIT-licensed MCP server for vocal/instrumental stem separation; operation requires metered AceDataCloud API access (paid per use), so the server is open source but the service behind it is not free.
 - [Pure Data](https://puredata.info/) - Visual programming environment for audio and multimedia.
 - [Csound](https://csound.com/) - Sound and music computing system.
 

@@ -109,7 +109,7 @@ def main():
 
     data = {
         "schema": "awesome-music-platforms.platforms.v1",
-        "updated": "2026-11-08",
+        "updated": "2026-12-21",
         "generated_from": "README.md category sections via scripts/generate_platforms_json.py",
         "platforms": platforms,
     }

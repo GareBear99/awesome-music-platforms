@@ -286,6 +286,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Production Expert](https://www.production-expert.com/) - Plugin reviews, production tutorials, and industry news.
 - [Audio Plugin Deals](https://audioplugin.deals/) - Plugin and sound-pack deals.
 - [Ready Release](https://www.readyrelease.net) - Paid release-production service for independent artists: human mastering, cover art, short-form video, and release planning, with packages from $179.
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-signup browser and mobile 8-track beat studio, synthesizer, and drum machine with 96 factory grooves, 100 playable sounds, and instant DAW MIDI export (Web PWA, Android APK, iOS AltStore; zero ads).
 - [JamLoom](https://hannes-software.com/jamloom/) - Offline chord-chart backing band studio for Windows, macOS, Linux, and Android, with 648 practice charts and Type-1 MIDI, WAV, and printable PDF export (free Community Edition with 54 tracks; Pro $19 one-time).
 - [GitHub Topics - audio-plugin](https://github.com/topics/audio-plugin) - Open-source plugin projects.
 - [GitHub Topics - juce](https://github.com/topics/juce) - JUCE-based audio projects.

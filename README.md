@@ -286,6 +286,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Production Expert](https://www.production-expert.com/) - Plugin reviews, production tutorials, and industry news.
 - [Audio Plugin Deals](https://audioplugin.deals/) - Plugin and sound-pack deals.
 - [Ready Release](https://www.readyrelease.net) - Paid release-production service for independent artists: human mastering, cover art, short-form video, and release planning, with packages from $179.
+- [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local audio pitch (±12 semitones, 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) practice utility with WAV/MP3 export and zero uploads.
 - [JamLoom](https://hannes-software.com/jamloom/) - Offline chord-chart backing band studio for Windows, macOS, Linux, and Android, with 648 practice charts and Type-1 MIDI, WAV, and printable PDF export (free Community Edition with 54 tracks; Pro $19 one-time).
 - [GitHub Topics - audio-plugin](https://github.com/topics/audio-plugin) - Open-source plugin projects.
 - [GitHub Topics - juce](https://github.com/topics/juce) - JUCE-based audio projects.

@@ -251,6 +251,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Twitch](https://www.twitch.tv/) - Live production, beatmaking, listening sessions, and performance streams.
 - [Kick](https://kick.com/) - Livestreaming platform for creator broadcasts.
 - [Vimeo](https://vimeo.com/) - Higher-quality video hosting for music visuals, reels, and portfolios.
+- [MusicToVideo](https://musictovideo.im/) - Browser-based AI music-to-video generator that turns audio tracks into music visuals and short-form video clips.
 
 ## Analytics & Artist Tools
 

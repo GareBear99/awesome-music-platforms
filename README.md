@@ -265,6 +265,7 @@ This list is built to support a real independent release ecosystem, including mu
 - [Feature.fm](https://feature.fm/) - Smart links, pre-saves, and fan journey analytics.
 - [Songstats](https://songstats.com/) - Music analytics for artists, labels, and managers.
 - [Public Records Spotify Play Count Scraper](https://apify.com/publicrecords/spotify-play-count-scraper) - Pay-per-use Apify Actor (free Apify tier available) that reads public Spotify pages for track play counts and monthly listeners via API or MCP; not affiliated with Spotify.
+- [Sonicert](https://sonicert.com/is-this-song-ai) - Free AI music detector for artists, labels, and playlist curators with interactive waveform timelines, C2PA metadata checks, locally verifiable SHA-256 screening receipts, and optional batch CSV screening.
 
 ## Music Communities
 
